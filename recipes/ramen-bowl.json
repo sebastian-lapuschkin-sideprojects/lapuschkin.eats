@@ -7,7 +7,7 @@
   },
   "tags": [{ "de": "Suppe", "en": "Soup" }, { "de": "herzhaft", "en": "savoury" }],
   "created": "2026-10-25",
-  "updated": "2026-10-29",
+  "updated": "2026-12-01",
   "defaultVariant": "basis",
   "variants": [
     {
@@ -15,6 +15,7 @@
       "label": { "de": "Grundrezept", "en": "Base" },
       "images": [
         "images/ramen-bowl-10.jpg",
+        "images/ramen-bowl-11.jpg",
         "images/ramen-bowl-1.jpg",
         "images/ramen-bowl-2.jpg",
         "images/ramen-bowl-3.jpg",
