@@ -60,14 +60,19 @@
                 "op": { "de": "Füllung auf den Teig streichen", "en": "spread filling on the dough" },
                 "children": [
                   {
-                    "op": { "de": "1 Std+ gehen lassen, 30 × 40 cm ausrollen", "en": "rise 1 hr+, roll out 30 × 40 cm" },
+                    "op": { "de": "30 × 40 cm ausrollen", "en": "roll out 30 × 40 cm" },
                     "children": [
                       {
-                        "op": { "de": "10 Min kneten", "en": "knead 10 min" },
+                        "op": { "de": "1 Std+ gehen lassen", "en": "rise 1 hr+" },
                         "children": [
-                          { "op": { "de": "vermengen", "en": "combine" }, "children": [{ "ing": "mehl" }, { "ing": "hefe" }, { "ing": "zucker" }, { "ing": "salz" }] },
-                          { "ing": "butter" },
-                          { "ing": "sojamilch" }
+                          {
+                            "op": { "de": "10 Min kneten", "en": "knead 10 min" },
+                            "children": [
+                              { "op": { "de": "vermengen", "en": "combine" }, "children": [{ "ing": "mehl" }, { "ing": "hefe" }, { "ing": "zucker" }, { "ing": "salz" }] },
+                              { "ing": "butter" },
+                              { "ing": "sojamilch" }
+                            ]
+                          }
                         ]
                       }
                     ]
