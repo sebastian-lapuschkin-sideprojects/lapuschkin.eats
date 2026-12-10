@@ -67,6 +67,8 @@
     "zucker": { "per100g": { "kcal": 400, "protein": 0, "carbs": 100, "fat": 0, "fiber": 0 }, "g_per_unit": { "g": 1, "EL": 12.5 }, "source": "BLS 4.0, 'Zucker weiß (Raffinadezucker/Weißzucker)' 38341 (S111000)" },
     "vanillezucker": { "per100g": { "kcal": 400, "protein": 0, "carbs": 100, "fat": 0, "fiber": 0 }, "g_per_unit": { "g": 1, "Packung": 8 }, "source": "BLS 4.0, 'Vanillezucker' 38778; Packung = 8 g laut Etikett Dr. Oetker Vanillinzucker (Open Food Facts, 4000521123017)" },
     "kakaopulver": { "per100g": { "kcal": 311, "protein": 25.5, "carbs": 12.3, "fat": 11.2, "fiber": 29.7 }, "g_per_unit": { "g": 1 }, "source": "BLS 4.0, 'Kakaopulver stark entölt' 38795 (S713000)" },
-    "zartbitterschokolade": { "per100g": { "kcal": 592, "protein": 6.6, "carbs": 33.1, "fat": 45.8, "fiber": null }, "g_per_unit": { "g": 1 }, "source": "Open Food Facts — Vivani Edel Bitter 70 % (vegan), 4044889000610, Etikett (Ballaststoffe nicht deklariert)" }
+    "zartbitterschokolade": { "per100g": { "kcal": 592, "protein": 6.6, "carbs": 33.1, "fat": 45.8, "fiber": null }, "g_per_unit": { "g": 1 }, "source": "Open Food Facts — Vivani Edel Bitter 70 % (vegan), 4044889000610, Etikett (Ballaststoffe nicht deklariert)" },
+    "vegane_butter": { "per100g": { "kcal": 720, "protein": 0.5, "carbs": 0.5, "fat": 80, "fiber": null }, "g_per_unit": { "g": 1 }, "source": "Open Food Facts — Alsan Bio-Margarine, 4002724000775, Etikett (Ballaststoffe nicht deklariert)" },
+    "trockenhefe": { "per100g": { "kcal": 169, "protein": 35.6, "carbs": 3.5, "fat": 1.5, "fiber": null }, "g_per_unit": { "g": 1, "Packung": 7 }, "source": "CoFID 2021 (UK), 'Yeast, dried' 17-379 (Ballaststoffe nicht bestimmt); Packung = 7 g (Dr. Oetker Hefe 4 × 7 g)" }
   }
 }

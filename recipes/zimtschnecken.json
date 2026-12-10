@@ -1,0 +1,91 @@
+{
+  "id": "zimtschnecken",
+  "title": { "de": "Zimtschnecken", "en": "Cinnamon rolls" },
+  "subtitle": {
+    "de": "Weicher Hefeteig mit Zimt-Zucker-Füllung aus der Auflaufform, ohne Zuckerguss.",
+    "en": "Soft yeast dough with a cinnamon-sugar filling, baked in a casserole dish, no icing."
+  },
+  "tags": [{ "de": "Kaffeepause", "en": "Coffee break" }, { "de": "Hefeteig", "en": "Yeast dough" }, { "de": "süß", "en": "sweet" }],
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "defaultVariant": "basis",
+  "variants": [
+    {
+      "id": "basis",
+      "label": { "de": "Grundrezept", "en": "Base" },
+      "images": ["images/zimtschnecken-1.jpg"],
+      "time": { "total": { "de": "ca. 2 Std 45 Min", "en": "approx. 2 hr 45 min" }, "active": { "de": "45 Min", "en": "45 min" } },
+      "note": {
+        "de": [
+          "Bewusst ohne Zuckerguss.",
+          "Man braucht ein Handrührgerät mit Knethaken und ein Nudelholz.",
+          "Die 10 Min Kneten sind wichtig, damit der Teig schön glatt wird.",
+          "Zimt darf es gern mehr sein."
+        ],
+        "en": [
+          "Deliberately without icing.",
+          "You need a hand mixer with dough hooks and a rolling pin.",
+          "The 10 minutes of kneading matter; they make the dough nice and smooth.",
+          "Feel free to use more cinnamon."
+        ]
+      },
+      "ingredients": [
+        { "id": "mehl", "food": "weizenmehl", "amount": 500, "unit": "g", "name": { "de": "Weizenmehl", "en": "Wheat flour" }, "note": { "de": "Type 550", "en": "type 550" } },
+        { "id": "hefe", "food": "trockenhefe", "amount": 1, "unit": "Packung", "name": { "de": "Trockenhefe", "en": "Dry yeast" } },
+        { "id": "zucker", "food": "zucker", "amount": 100, "unit": "g", "name": { "de": "Zucker", "en": "Sugar" } },
+        { "id": "salz", "food": "salz", "amount": 0.5, "unit": "TL", "name": { "de": "Salz", "en": "Salt" } },
+        { "id": "butter", "food": "vegane_butter", "amount": 50, "unit": "g", "name": { "de": "vegane Butter", "en": "Vegan butter" }, "note": { "de": "z. B. Alsan, zimmerwarm", "en": "e.g. Alsan, at room temperature" } },
+        { "id": "sojamilch", "food": "sojamilch", "amount": 250, "unit": "ml", "name": { "de": "Sojamilch", "en": "Soy milk" } },
+        { "id": "butter_fuellung", "food": "vegane_butter", "amount": 80, "unit": "g", "name": { "de": "vegane Butter", "en": "Vegan butter" }, "note": { "de": "für die Füllung, z. B. Alsan", "en": "for the filling, e.g. Alsan" } },
+        { "id": "zucker_fuellung", "food": "zucker", "amount": 80, "unit": "g", "name": { "de": "Zucker", "en": "Sugar" }, "note": { "de": "für die Füllung", "en": "for the filling" } },
+        { "id": "zimt", "food": "zimt", "amount": 2, "unit": "TL", "name": { "de": "Zimt", "en": "Cinnamon" }, "note": { "de": "gern mehr", "en": "more is fine" } }
+      ],
+      "steps": [
+        { "section": { "de": "Teig", "en": "Dough" }, "text": { "de": "Mehl, Trockenhefe, Zucker und Salz in einer Rührschüssel vermengen. Die zimmerwarme vegane Butter dazugeben und mit den Knethaken des Handrührgeräts einarbeiten. Die Sojamilch eingießen und den Teig 10 Min kneten, bis er schön glatt ist.", "en": "Combine flour, dry yeast, sugar and salt in a mixing bowl. Add the room-temperature vegan butter and work it in with the dough hooks of a hand mixer. Pour in the soy milk and knead the dough for 10 min until it is nice and smooth." }, "uses": ["mehl", "hefe", "zucker", "salz", "butter", "sojamilch"] },
+        { "section": { "de": "Gehen lassen", "en": "Rise" }, "text": { "de": "Die Schüssel abdecken und den Teig mindestens 1 Std gehen lassen.", "en": "Cover the bowl and let the dough rise for at least 1 hr." }, "uses": [] },
+        { "section": { "de": "Füllung", "en": "Filling" }, "text": { "de": "Die vegane Butter in der Mikrowelle anschmelzen, ohne es zu übertreiben; sie soll nur schön weich werden. Zucker und Zimt dazugeben und gut vermengen. Die Masse abkühlen lassen, bis sie streichfähig ist und nicht mehr wegläuft.", "en": "Soften the vegan butter in the microwave without overdoing it; it only needs to get nice and soft. Add sugar and cinnamon and mix well. Let the mixture cool until it is spreadable and no longer runny." }, "uses": ["butter_fuellung", "zucker_fuellung", "zimt"] },
+        { "section": { "de": "Ausrollen", "en": "Roll out" }, "text": { "de": "Eine Auflaufform von ca. 25 × 35 cm (oder eine entsprechende Fläche) einfetten. Arbeitsfläche und Nudelholz mit Mehl bestäuben und den Hefeteig zu einem Rechteck von ca. 30 × 40 cm ausrollen.", "en": "Grease a casserole dish of about 25 × 35 cm (or an equivalent area). Dust the work surface and rolling pin with flour and roll the yeast dough into a rectangle of about 30 × 40 cm." }, "uses": [] },
+        { "section": { "de": "Füllen und aufrollen", "en": "Fill and roll up" }, "text": { "de": "Die Füllung gleichmäßig auf dem Teig verstreichen. Den Teig so aufrollen, dass eine ca. 40 cm lange Rolle entsteht.", "en": "Spread the filling evenly over the dough. Roll the dough up so that you get a roll about 40 cm long." }, "optionalText": { "de": "Reicht die Füllung nicht, den Rest mit Margarine bestreichen und etwas Zucker und Zimt darüberstreuen.", "en": "If the filling does not stretch, brush the rest with margarine and sprinkle a little sugar and cinnamon over it." }, "uses": [] },
+        { "section": { "de": "Schneiden", "en": "Slice" }, "text": { "de": "Die Rolle in Scheiben von 2–3 Fingern Breite schneiden. Die Schnecken mit etwas Abstand in die Form legen, damit sie beim Backen gut aufgehen können. Die Form mit einem feuchten Tuch abdecken und die Teiglinge nochmal 30 Min gehen lassen.", "en": "Cut the roll into slices two to three fingers wide. Place the rolls in the dish with a little space between them so they can rise well while baking. Cover the dish with a damp cloth and let the rolls rise for another 30 min." }, "uses": [] },
+        { "section": { "de": "Backen", "en": "Bake" }, "text": { "de": "Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Die Zimtschnecken mit etwas Wasser besprühen, sofort auf der mittleren Schiene in den Ofen schieben und 25 Min backen.", "en": "Preheat the oven to 180 °C (conventional). Spray the cinnamon rolls with a little water, put them straight onto the middle rack and bake for 25 min." }, "uses": [] },
+        { "section": { "de": "Abkühlen", "en": "Cool" }, "text": { "de": "Herausnehmen und abkühlen lassen. Möglichst nicht alle sofort aufessen.", "en": "Take them out and let them cool. Try not to eat them all at once." }, "uses": [] }
+      ],
+      "tree": {
+        "op": { "de": "mit Wasser besprühen, 25 Min backen, abkühlen", "en": "spray with water, bake 25 min, cool" },
+        "children": [
+          {
+            "op": { "de": "aufrollen, in Scheiben schneiden, 30 Min gehen lassen", "en": "roll up, slice, rise 30 min" },
+            "children": [
+              {
+                "op": { "de": "Füllung auf den Teig streichen", "en": "spread filling on the dough" },
+                "children": [
+                  {
+                    "op": { "de": "1 Std+ gehen lassen, 30 × 40 cm ausrollen", "en": "rise 1 hr+, roll out 30 × 40 cm" },
+                    "children": [
+                      {
+                        "op": { "de": "10 Min kneten", "en": "knead 10 min" },
+                        "children": [
+                          { "op": { "de": "vermengen", "en": "combine" }, "children": [{ "ing": "mehl" }, { "ing": "hefe" }, { "ing": "zucker" }, { "ing": "salz" }] },
+                          { "ing": "butter" },
+                          { "ing": "sojamilch" }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": { "de": "vermengen, abkühlen", "en": "mix, cool" },
+                    "children": [
+                      { "op": { "de": "anschmelzen", "en": "soften" }, "children": [{ "ing": "butter_fuellung" }] },
+                      { "ing": "zucker_fuellung" },
+                      { "ing": "zimt" }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
