@@ -390,10 +390,34 @@
 
   function ingAndSteps(v, f, im) {
     var h = '<div class="cols"><section class="panel"><h2>' + esc(ui("ingredients")) + '</h2><ul class="ing">';
+    // "mergeInto": "<id>" adds an ingredient (same unit) to another one in this list only,
+    // shown as "180 g Zucker (100 + 80 g)"; steps, table and nutrition keep them separate.
     v.ingredients.forEach(function (ing) {
-      var note = ing.note ? " <em>(" + esc(t(ing.note)) + ")</em>" : "";
+      if (ing.mergeInto && im[ing.mergeInto]) return;
+      var shown = ing, split = "";
+      var parts = v.ingredients.filter(function (x) { return x.mergeInto === ing.id && x.amount != null; });
+      if (parts.length && ing.amount != null) {
+        var all = [ing].concat(parts);
+        shown = { unit: ing.unit, amount: 0 };
+        if (all.some(function (x) { return x.max != null; })) shown.max = 0;
+        all.forEach(function (x) {
+          shown.amount += x.amount;
+          if (shown.max != null) shown.max += (x.max != null ? x.max : x.amount);
+        });
+        var u = ing.unit || "";
+        split = all.map(function (x) {
+          var s = num(x.amount * f, u);
+          if (x.max != null) s += "\u2013" + num(x.max * f, u);
+          return s;
+        }).join(" + ");
+        if (unitStr(u)) split += " " + unitStr(u);
+      }
+      var inner = [];
+      if (ing.note) inner.push(esc(t(ing.note)));
+      if (split) inner.push(esc(split));
+      var note = inner.length ? " <em>(" + inner.join("; ") + ")</em>" : "";
       var badge = ing.optional ? '<span class="badge">' + esc(ui("optional")) + "</span>" : "";
-      h += '<li' + (ing.optional ? ' class="opt"' : "") + '><span class="amt">' + esc(amtOnly(ing, f)) + "</span><span>" + esc(t(ing.name)) + note + badge + "</span></li>";
+      h += '<li' + (ing.optional ? ' class="opt"' : "") + '><span class="amt">' + esc(amtOnly(shown, f)) + "</span><span>" + esc(t(ing.name)) + note + badge + "</span></li>";
     });
     h += "</ul>" + nutritionHTML(v, f) + "</section><section class=\"panel\"><h2>" + esc(ui("method")) + "</h2><div class=\"steps\">";
     var lastS = null;

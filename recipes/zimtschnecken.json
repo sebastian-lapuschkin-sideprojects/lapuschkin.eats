@@ -34,10 +34,10 @@
         { "id": "hefe", "food": "trockenhefe", "amount": 1, "unit": "Packung", "name": { "de": "Trockenhefe", "en": "Dry yeast" } },
         { "id": "zucker", "food": "zucker", "amount": 100, "unit": "g", "name": { "de": "Zucker", "en": "Sugar" } },
         { "id": "salz", "food": "salz", "amount": 0.5, "unit": "TL", "name": { "de": "Salz", "en": "Salt" } },
-        { "id": "butter", "food": "vegane_butter", "amount": 50, "unit": "g", "name": { "de": "vegane Butter", "en": "Vegan butter" }, "note": { "de": "z. B. Alsan, zimmerwarm", "en": "e.g. Alsan, at room temperature" } },
+        { "id": "butter", "food": "vegane_butter", "amount": 50, "unit": "g", "name": { "de": "vegane Butter", "en": "Vegan butter" }, "note": { "de": "z. B. Alsan", "en": "e.g. Alsan" } },
         { "id": "sojamilch", "food": "sojamilch", "amount": 250, "unit": "ml", "name": { "de": "Sojamilch", "en": "Soy milk" } },
-        { "id": "butter_fuellung", "food": "vegane_butter", "amount": 80, "unit": "g", "name": { "de": "vegane Butter", "en": "Vegan butter" }, "note": { "de": "für die Füllung, z. B. Alsan", "en": "for the filling, e.g. Alsan" } },
-        { "id": "zucker_fuellung", "food": "zucker", "amount": 80, "unit": "g", "name": { "de": "Zucker", "en": "Sugar" }, "note": { "de": "für die Füllung", "en": "for the filling" } },
+        { "id": "butter_fuellung", "mergeInto": "butter", "food": "vegane_butter", "amount": 80, "unit": "g", "name": { "de": "vegane Butter", "en": "Vegan butter" }, "note": { "de": "für die Füllung, z. B. Alsan", "en": "for the filling, e.g. Alsan" } },
+        { "id": "zucker_fuellung", "mergeInto": "zucker", "food": "zucker", "amount": 80, "unit": "g", "name": { "de": "Zucker", "en": "Sugar" }, "note": { "de": "für die Füllung", "en": "for the filling" } },
         { "id": "zimt", "food": "zimt", "amount": 2, "unit": "TL", "name": { "de": "Zimt", "en": "Cinnamon" }, "note": { "de": "gern mehr", "en": "more is fine" } }
       ],
       "steps": [
