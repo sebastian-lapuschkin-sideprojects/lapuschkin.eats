@@ -81,8 +81,65 @@
     nutri_pct: { de: "% = Anteil an der Energie (Eiwei\u00df und KH je 4, Fett 9 kcal/g).", en: "% = share of energy (protein and carbs 4, fat 9 kcal/g each)." },
     share: { de: "Link kopieren", en: "Copy link" },
     copied: { de: "kopiert \u2713", en: "copied \u2713" },
-    custom: { de: "eigene", en: "custom" }
+    custom: { de: "eigene", en: "custom" },
+    wake_off: { de: "Bildschirm anlassen", en: "Keep screen on" },
+    wake_on: { de: "Bildschirm bleibt an \u2713", en: "Screen stays on \u2713" },
+    wake_fail: { de: "hier nicht m\u00f6glich", en: "not possible here" },
+    wake_title: { de: "Verhindert, dass sich der Bildschirm abschaltet, solange das Rezept offen ist.", en: "Stops the screen from turning off while the recipe is open." }
   };
+
+  // ---- keep screen on (Screen Wake Lock API) ------------------------------
+  // The button only appears where the browser offers the API. The browser drops the
+  // lock whenever the tab is hidden, so it is re-requested when the page becomes
+  // visible again. The wish is remembered per device; the lock is held only on
+  // recipe pages.
+  var WAKE_OK = !!(navigator.wakeLock && typeof navigator.wakeLock.request === "function");
+  var wakeLock = null, wakePending = false, wakeView = false, wakeWant = false;
+  try { wakeWant = localStorage.getItem("eats-wake") === "1"; } catch (e) {}
+  function wakeSave() { try { localStorage.setItem("eats-wake", wakeWant ? "1" : "0"); } catch (e) {} }
+  function wakeBtnSync(msg) {
+    var b = app.querySelector(".wakebtn");
+    if (!b) return;
+    var on = !!wakeLock;
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    b.textContent = msg || ui(on ? "wake_on" : "wake_off");
+  }
+  function wakeAcquire(fromTap) {
+    if (!WAKE_OK || wakeLock || wakePending || !wakeView || !wakeWant || document.visibilityState !== "visible") return;
+    wakePending = true;
+    navigator.wakeLock.request("screen").then(function (s) {
+      wakePending = false;
+      if (!wakeView || !wakeWant) { s.release().catch(function () {}); return; }
+      wakeLock = s;
+      s.addEventListener("release", function () { if (wakeLock === s) { wakeLock = null; wakeBtnSync(); } });
+      wakeBtnSync();
+    }, function () {
+      wakePending = false;
+      if (!fromTap) { wakeBtnSync(); return; }
+      wakeWant = false; wakeSave();
+      wakeBtnSync(ui("wake_fail"));
+      setTimeout(function () { wakeBtnSync(); }, 2500);
+    });
+  }
+  function wakeRelease() {
+    var s = wakeLock;
+    wakeLock = null;
+    if (s) s.release().catch(function () {});
+    wakeBtnSync();
+  }
+  function wakeSetView(on) {
+    wakeView = on;
+    if (on) wakeAcquire(false); else wakeRelease();
+  }
+  function wakeToggle() {
+    if (wakeLock) { wakeWant = false; wakeSave(); wakeRelease(); }
+    else { wakeWant = true; wakeSave(); wakeAcquire(true); }
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible") wakeAcquire(false);
+  });
+
   var SHARE_BASE = "https://sebastian-lapuschkin-sideprojects.github.io/lapuschkin.eats/";
   var BASE_PATH = (function () {
     try { var s = document.currentScript && document.currentScript.src; if (s) return new URL(".", s).pathname; } catch (e) {}
@@ -335,7 +392,9 @@
     var im = {}; v.ingredients.forEach(function (i) { im[i.id] = i; });
     var h = "";
 
-    h += '<p class="back"><a data-route="index" href="' + esc(pathFor("index")) + '">' + esc(ui("back")) + '</a><button class="sharebtn" type="button">' + esc(ui("share")) + "</button></p>";
+    h += '<p class="back"><a data-route="index" href="' + esc(pathFor("index")) + '">' + esc(ui("back")) + '</a><span class="backbtns">' +
+      (WAKE_OK ? '<button class="sharebtn wakebtn" type="button" aria-pressed="' + (wakeLock ? "true" : "false") + '" title="' + esc(ui("wake_title")) + '">' + esc(ui(wakeLock ? "wake_on" : "wake_off")) + "</button>" : "") +
+      '<button class="sharebtn" type="button">' + esc(ui("share")) + "</button></span></p>";
     h += '<div class="r-head"><div class="eyebrow">' + g.tags.map(function (x) { return esc(t(x)); }).join(" / ") + "</div>";
     h += "<h1>" + esc(t(g.title)) + "</h1>";
     if (g.subtitle) h += '<p class="sub">' + esc(t(g.subtitle)) + "</p></div>";
@@ -571,7 +630,9 @@
     app.querySelectorAll(".vfav").forEach(function (b) {
       b.onclick = function () { var i = parseInt(b.dataset.fav, 10); setFav(g, g.variants[i].id); st(g).vi = i; rerender(g); syncVariantURL(g); };
     });
-    app.querySelectorAll(".sharebtn").forEach(function (b) {
+    var wb = app.querySelector(".wakebtn");
+    if (wb) { wb.onclick = wakeToggle; wakeBtnSync(); }
+    app.querySelectorAll(".sharebtn:not(.wakebtn)").forEach(function (b) {
       b.onclick = function () {
         var p = location.pathname;
         if (p.indexOf(BASE_PATH) === 0) p = p.slice(BASE_PATH.length);
@@ -651,7 +712,7 @@
     }
     else if (id === "about") { app.innerHTML = aboutHTML(); }
     else { app.innerHTML = indexHTML(); }
-    markNav(id); applyChrome(); startCarousel();
+    markNav(id); applyChrome(); startCarousel(); wakeSetView(!!g);
   }
   function navTo(id, variant) {
     try { history.pushState(null, "", pathFor(id, variant)); } catch (e) {}
