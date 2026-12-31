@@ -20,11 +20,11 @@
       "note": {
         "de": [
           "Als Beilage passen Spätzle, Semmelknödel oder Pasta, oder was das Herz begehrt.",
-          "Statt einer dritten Paprika gehen auch 150 g geviertelte Champignons."
+          "Statt einer zusätzlichen Paprika gehen auch geviertelte Champignons."
         ],
         "en": [
           "Serve with spätzle, bread dumplings or pasta, or whatever your heart desires.",
-          "Instead of a third bell pepper, 150 g of quartered button mushrooms work too."
+          "Instead of an additional bell pepper, quartered button mushrooms work too."
         ]
       },
       "ingredients": [
@@ -35,15 +35,14 @@
         { "id": "sojasauce", "food": "sojasauce", "amount": 60, "unit": "g", "name": { "de": "Sojasauce", "en": "Soy sauce" } },
         { "id": "soja", "food": "sojaschnetzel", "amount": 150, "unit": "g", "name": { "de": "Sojawürfel oder -schnetzel", "en": "Soy chunks or strips" }, "note": { "de": "trocken", "en": "dry" } },
         { "id": "tomaten", "food": "passierte_tomaten", "amount": 500, "unit": "g", "name": { "de": "passierte Tomaten", "en": "Passata" } },
-        { "id": "wasser", "food": "wasser", "amount": 500, "unit": "g", "name": { "de": "Wasser", "en": "Water" } },
-        { "id": "bruehe", "food": "gemuesebruehe_pulver", "amount": null, "name": { "de": "Gemüsebrühe-Pulver", "en": "Vegetable stock powder" }, "note": { "de": "für 500 ml Brühe, Menge laut Packung", "en": "for 500 ml of stock, amount as per the packet" } },
+        { "id": "bruehe", "food": "gemuesebruehe_fluessig", "amount": 500, "unit": "ml", "name": { "de": "Gemüsebrühe", "en": "Vegetable stock" } },
         { "id": "paprikapulver", "food": "paprika", "amount": 1, "unit": "EL", "name": { "de": "Paprikapulver edelsüß", "en": "Sweet paprika" } },
         { "id": "pfeffer", "food": "schwarzer_pfeffer", "amount": 0.5, "unit": "TL", "name": { "de": "Pfeffer", "en": "Pepper" } },
         { "id": "majoran", "food": "majoran", "amount": 1, "unit": "TL", "name": { "de": "Majoran", "en": "Marjoram" }, "note": { "de": "gehäuft", "en": "heaped" } },
         { "id": "kakao", "food": "kakaopulver", "amount": 1, "unit": "TL", "name": { "de": "Kakaopulver", "en": "Cocoa powder" } },
         { "id": "paprika", "food": "paprikaschote", "amount": 2, "unit": "", "name": { "de": "Paprikaschoten", "en": "Bell peppers" }, "note": { "de": "entkernt, in Streifen", "en": "deseeded, in strips" } },
-        { "id": "paprika_extra", "food": "paprikaschote", "amount": 1, "unit": "", "name": { "de": "Paprikaschote", "en": "Bell pepper" }, "note": { "de": "eine dritte, oder stattdessen Champignons", "en": "a third one, or mushrooms instead" }, "optional": true },
-        { "id": "champignons", "food": "champignons", "amount": 150, "unit": "g", "name": { "de": "Champignons", "en": "Button mushrooms" }, "note": { "de": "geviertelt; statt der dritten Paprika", "en": "quartered; instead of the third pepper" }, "optional": true },
+        { "id": "paprika_extra", "food": "paprikaschote", "amount": 1, "unit": "", "name": { "de": "zusätzliche Paprikaschote", "en": "Additional bell pepper" }, "note": { "de": "oder stattdessen Champignons", "en": "or mushrooms instead" }, "optional": true },
+        { "id": "champignons", "food": "champignons", "amount": 150, "unit": "g", "name": { "de": "Champignons", "en": "Button mushrooms" }, "note": { "de": "geviertelt; statt der zusätzlichen Paprika", "en": "quartered; instead of the additional pepper" }, "optional": true },
         { "id": "petersilie", "food": "petersilie", "amount": null, "name": { "de": "Petersilie", "en": "Parsley" }, "note": { "de": "gehackt, zur Deko", "en": "chopped, to garnish" }, "optional": true },
         { "id": "beilage", "amount": null, "name": { "de": "Beilage nach Wahl", "en": "Side of your choice" }, "note": { "de": "z. B. Spätzle, Semmelknödel oder Pasta", "en": "e.g. spätzle, bread dumplings or pasta" }, "optional": true }
       ],
@@ -51,8 +50,8 @@
         { "section": { "de": "Vorbereiten", "en": "Prepare" }, "text": { "de": "Zwiebeln und Knoblauch fein hacken.", "en": "Finely chop the onions and garlic." }, "uses": ["zwiebel", "knoblauch"] },
         { "section": { "de": "Anbraten", "en": "Fry" }, "text": { "de": "Etwas Rapsöl in einem Topf erhitzen und Zwiebeln und Knoblauch darin anbraten.", "en": "Heat a little rapeseed oil in a pot and fry the onions and garlic in it." }, "uses": ["oel", "zwiebel", "knoblauch"] },
         { "section": { "de": "Ablöschen", "en": "Deglaze" }, "text": { "de": "Mit Tomatenmark und Sojasauce ablöschen, alles gut vermengen und ca. 1 Min mitbraten.", "en": "Deglaze with tomato paste and soy sauce, mix everything well and fry for about 1 min." }, "uses": ["tomatenmark", "sojasauce"] },
-        { "section": { "de": "Köcheln", "en": "Simmer" }, "text": { "de": "Sojawürfel, passierte Tomaten, Wasser, Gemüsebrühe-Pulver, Paprikapulver, Pfeffer, Majoran und Kakaopulver dazugeben und alles gut verrühren. Den Deckel aufsetzen und das Gulasch 20 Min bei mittlerer Hitze köcheln lassen, dabei gelegentlich umrühren.", "en": "Add the soy chunks, passata, water, stock powder, paprika, pepper, marjoram and cocoa powder and stir everything well. Put the lid on and simmer the goulash over medium heat for 20 min, stirring occasionally." }, "uses": ["soja", "tomaten", "wasser", "bruehe", "paprikapulver", "pfeffer", "majoran", "kakao"] },
-        { "section": { "de": "Gemüse schneiden", "en": "Cut the vegetables" }, "text": { "de": "Währenddessen die Paprika entkernen und in Streifen von 5–8 mm Breite und 2–3 cm Länge (oder nach Belieben) schneiden.", "en": "Meanwhile, deseed the bell peppers and cut them into strips 5–8 mm wide and 2–3 cm long (or as you like)." }, "optionalText": { "de": "Die dritte Paprika genauso schneiden oder stattdessen die Champignons vierteln.", "en": "Cut the third pepper the same way, or quarter the mushrooms instead." }, "uses": ["paprika", "paprika_extra", "champignons"] },
+        { "section": { "de": "Köcheln", "en": "Simmer" }, "text": { "de": "Sojawürfel, passierte Tomaten, Gemüsebrühe, Paprikapulver, Pfeffer, Majoran und Kakaopulver dazugeben und alles gut verrühren. Den Deckel aufsetzen und das Gulasch 20 Min bei mittlerer Hitze köcheln lassen, dabei gelegentlich umrühren.", "en": "Add the soy chunks, passata, vegetable stock, paprika, pepper, marjoram and cocoa powder and stir everything well. Put the lid on and simmer the goulash over medium heat for 20 min, stirring occasionally." }, "uses": ["soja", "tomaten", "bruehe", "paprikapulver", "pfeffer", "majoran", "kakao"] },
+        { "section": { "de": "Gemüse schneiden", "en": "Cut the vegetables" }, "text": { "de": "Währenddessen die Paprika entkernen und in Streifen von 5–8 mm Breite und 2–3 cm Länge (oder nach Belieben) schneiden.", "en": "Meanwhile, deseed the bell peppers and cut them into strips 5–8 mm wide and 2–3 cm long (or as you like)." }, "optionalText": { "de": "Die zusätzliche Paprika genauso schneiden oder stattdessen die Champignons vierteln.", "en": "Cut the additional pepper the same way, or quarter the mushrooms instead." }, "uses": ["paprika", "paprika_extra", "champignons"] },
         { "section": { "de": "Fertig garen", "en": "Finish cooking" }, "text": { "de": "Nach den 20 Min Köchelzeit das Gemüse zugeben, umrühren und nochmal 7–10 Min garen.", "en": "Once the 20 min of simmering are up, add the vegetables, stir and cook for another 7–10 min." }, "uses": [] },
         { "section": { "de": "Anrichten", "en": "Serve" }, "text": { "de": "Mit einer Beilage nach Wahl anrichten und reinhauen.", "en": "Serve with a side of your choice and dig in." }, "optionalText": { "de": "Mit gehackter Petersilie bestreuen.", "en": "Sprinkle with chopped parsley." }, "uses": ["beilage", "petersilie"] }
       ],
@@ -82,7 +81,6 @@
                   },
                   { "ing": "soja" },
                   { "ing": "tomaten" },
-                  { "ing": "wasser" },
                   { "ing": "bruehe" },
                   { "ing": "paprikapulver" },
                   { "ing": "pfeffer" },
