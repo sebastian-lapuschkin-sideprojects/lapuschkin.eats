@@ -39,7 +39,7 @@
         { "id": "paprikapulver", "food": "paprika", "amount": 1, "unit": "EL", "name": { "de": "Paprikapulver edelsüß", "en": "Sweet paprika" } },
         { "id": "pfeffer", "food": "schwarzer_pfeffer", "amount": 0.5, "unit": "TL", "name": { "de": "Pfeffer", "en": "Pepper" } },
         { "id": "majoran", "food": "majoran", "amount": 1, "unit": "TL", "name": { "de": "Majoran", "en": "Marjoram" }, "note": { "de": "gehäuft", "en": "heaped" } },
-        { "id": "kakao", "food": "kakaopulver", "amount": 1, "unit": "TL", "name": { "de": "Kakaopulver", "en": "Cocoa powder" } },
+        { "id": "kakao", "food": "kakaopulver", "amount": 1, "unit": "TL", "name": { "de": "Kakaopulver", "en": "Cocoa powder" }, "note": { "de": "ungesüßter Backkakao", "en": "unsweetened baking cocoa" } },
         { "id": "paprika", "food": "paprikaschote", "amount": 2, "unit": "", "name": { "de": "Paprikaschoten", "en": "Bell peppers" }, "note": { "de": "entkernt, in Streifen", "en": "deseeded, in strips" } },
         { "id": "paprika_extra", "food": "paprikaschote", "amount": 1, "unit": "", "name": { "de": "zusätzliche Paprikaschote", "en": "Additional bell pepper" }, "note": { "de": "oder stattdessen Champignons", "en": "or mushrooms instead" }, "optional": true },
         { "id": "champignons", "food": "champignons", "amount": 150, "unit": "g", "name": { "de": "Champignons", "en": "Button mushrooms" }, "note": { "de": "geviertelt; statt der zusätzlichen Paprika", "en": "quartered; instead of the additional pepper" }, "optional": true },
