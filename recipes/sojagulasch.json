@@ -13,7 +13,7 @@
     {
       "id": "basis",
       "label": { "de": "Grundrezept", "en": "Base" },
-      "placeholder": "bowl",
+      "images": ["images/sojagulasch-1.jpg", "images/sojagulasch-2.jpg"],
       "baseServings": 4,
       "servingsUnit": { "de": "Portionen", "en": "servings" },
       "time": { "total": { "de": "ca. 45 Min", "en": "approx. 45 min" }, "active": { "de": "15 Min", "en": "15 min" } },
